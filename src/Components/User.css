@@ -1,0 +1,44 @@
+/* ===============================
+   WELCOME SEARCH (LIGHT MODE)
+   =============================== */
+/*
+  Default styles (light mode)
+  No class prefix required
+*/
+
+
+/* ===============================
+   CONTAINER
+   =============================== */
+.welcome-container {
+  text-align: center;
+
+  padding: 40px 20px 24px;
+
+  /* inherits background from parent */
+  background-color: transparent;
+}
+
+
+/* ===============================
+   TITLE
+   =============================== */
+.welcome-title {
+  font-size: 28px;
+  font-weight: 700;
+
+  color: #07305D;
+
+  margin: 0 0 8px;
+}
+
+
+/* ===============================
+   SUBTITLE
+   =============================== */
+.welcome-subtitle {
+  font-size: 15px;
+  color: #6b7280;
+
+  margin: 0 0 28px;
+}

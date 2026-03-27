@@ -1,0 +1,361 @@
+/* ===============================
+   GOOGLE FONT IMPORT
+   =============================== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+
+/* ===============================
+   PAGE WRAPPER
+   =============================== */
+.role-page {
+  min-height: auto;
+  background-color: #F2F2F2;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 36px 16px 80px;
+
+  font-family: 'Inter', sans-serif;
+
+  box-sizing: border-box;
+}
+
+
+/* ===============================
+   CHANGE INSTITUTE BUTTON
+   =============================== */
+.role-page__change-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  background: #ffffff;
+  border: none;
+  border-radius: 24px;
+
+  padding: 10px 22px;
+
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a2b4a;
+
+  cursor: pointer;
+  margin-bottom: 20px;
+
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+
+  transition: box-shadow 0.15s ease, background 0.15s ease;
+  letter-spacing: -0.01em;
+}
+
+/* Hover effect */
+.role-page__change-btn:hover {
+  background: #f7f8fa;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+
+/* SVG inside button */
+.role-page__change-btn svg {
+  flex-shrink: 0;
+}
+
+
+/* ===============================
+   SELECTED INSTITUTE CARD
+   =============================== */
+.role-page__institute-card {
+  width: 100%;
+  max-width: 580px;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  background: #dce9f8;
+  border: 1.5px solid #c2d8f0;
+  border-radius: 14px;
+
+  padding: 14px 18px;
+  margin-bottom: 28px;
+
+  box-sizing: border-box;
+}
+
+/* Institute logo */
+.role-page__institute-logo {
+  width: 52px;
+  height: 52px;
+
+  border-radius: 50%;
+  object-fit: cover;
+
+  flex-shrink: 0;
+
+  border: 1.5px solid #b8d0ec;
+}
+
+/* Institute info container */
+.role-page__institute-info {
+  flex: 1;
+}
+
+/* Institute name */
+.role-page__institute-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a2b4a;
+
+  margin: 0 0 3px;
+  letter-spacing: -0.01em;
+}
+
+/* Institute location */
+.role-page__institute-location {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  font-size: 13px;
+  color: #5a6a80;
+  margin: 0;
+}
+
+/* Location icon */
+.role-page__institute-location svg {
+  flex-shrink: 0;
+  opacity: 0.65;
+}
+
+/* Verified badge */
+.role-page__verified-badge {
+  width: 28px;
+  height: 28px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+
+/* ===============================
+   TITLE SECTION
+   =============================== */
+.role-page__title-block {
+  text-align: center;
+  margin-bottom: 28px;
+
+  width: 100%;
+  max-width: 580px;
+}
+
+.role-page__title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1a2b4a;
+
+  letter-spacing: -0.02em;
+  margin: 0 0 8px;
+}
+
+.role-page__subtitle {
+  font-size: 14px;
+  color: #7a8a9a;
+
+  margin: 0;
+  line-height: 1.5;
+}
+
+
+/* ===============================
+   ROLE LIST
+   =============================== */
+.role-page__list {
+  width: 100%;
+  max-width: 580px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  margin-bottom: 40px;
+}
+
+
+/* ===============================
+   ROLE CARD
+   =============================== */
+.role-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #ffffff;
+  border: 1px solid #e4e8ef;
+  border-radius: 14px;
+
+  padding: 16px 18px;
+  cursor: pointer;
+
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease,
+    transform 0.12s ease;
+
+  box-sizing: border-box;
+}
+
+/* Hover effect */
+.role-card:hover {
+  border-color: #aac4e0;
+  box-shadow: 0 2px 14px rgba(30, 58, 110, 0.08);
+  transform: translateY(-1px);
+}
+
+/* Active (click) */
+.role-card:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Left section */
+.role-card__left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+
+/* ===============================
+   ROLE ICON
+   =============================== */
+.role-card__icon {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 11px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+}
+
+/* Icon inside */
+.role-card__icon img,
+.role-card__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Role-specific background colors */
+.role-card__icon--admin {
+  background-color: #e6f4ee;
+}
+.role-card__icon--principal {
+  background-color: #f0ebff;
+}
+.role-card__icon--teacher {
+  background-color: #e7f3fb;
+}
+.role-card__icon--parent {
+  background-color: #fff1e8;
+}
+
+
+/* ===============================
+   ROLE TEXT
+   =============================== */
+.role-card__label {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a2b4a;
+
+  margin-bottom: 2px;
+  letter-spacing: -0.01em;
+}
+
+.role-card__desc {
+  font-size: 12.5px;
+  color: #9aa4b0;
+  margin: 0;
+}
+
+
+/* ===============================
+   ARROW BUTTON
+   =============================== */
+.role-card__arrow {
+  width: 32px;
+  height: 32px;
+
+  border-radius: 8px;
+  background: #f5f6f8;
+  border: 1.5px solid #e4e8ef;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  transition: background 0.15s ease;
+}
+
+/* Hover effect */
+.role-card:hover .role-card__arrow {
+  background: #eaeff5;
+}
+
+
+/* ===============================
+   FOOTER HINT
+   =============================== */
+.role-page__footer-hint {
+  font-size: 13px;
+  color: #8a96a4;
+
+  text-align: center;
+  max-width: 480px;
+
+  line-height: 1.6;
+
+  margin-top: 200px; /* pushes footer far down */
+}
+
+/* Link styling */
+.role-page__footer-hint a {
+  color: #2f80ed;
+  text-decoration: none;
+}
+
+.role-page__footer-hint a:hover {
+  text-decoration: underline;
+}
+
+
+/* ===============================
+   RESPONSIVE (MOBILE)
+   =============================== */
+@media (max-width: 520px) {
+
+  .role-page {
+    padding: 28px 16px 60px;
+  }
+
+  .role-page__title {
+    font-size: 23px;
+  }
+
+  .role-page__institute-card {
+    padding: 12px 14px;
+  }
+
+  .role-card {
+    padding: 14px 14px;
+  }
+
+  .role-page__change-btn {
+    font-size: 13.5px;
+  }
+}

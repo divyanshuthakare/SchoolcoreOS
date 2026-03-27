@@ -1,0 +1,40 @@
+/* ===============================
+   INSTITUTE LIST CONTAINER
+   =============================== */
+.institute-list {
+  width: 100%;
+  max-width: 560px; /* restrict width for better readability */
+
+  margin: 0 auto;   /* center horizontally */
+
+  display: flex;
+  flex-direction: column; /* stack cards vertically */
+  gap: 10px; /* spacing between cards */
+}
+
+
+/* ===============================
+   EMPTY STATE (NO DATA)
+   =============================== */
+.institute-list__empty {
+  text-align: center;
+  color: #999; /* muted text */
+
+  font-size: 14px;
+  padding: 32px 0;
+
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+
+/* ===============================
+   RESPONSIVE (MOBILE)
+   =============================== */
+@media (max-width: 600px) {
+
+  .institute-list {
+    max-width: 100%; /* full width on mobile */
+    gap: 10px;
+  }
+}

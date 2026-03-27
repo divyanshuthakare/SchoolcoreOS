@@ -1,0 +1,86 @@
+/* ===============================
+   HEADER CONTAINER
+   =============================== */
+.header {
+  display: flex;
+  align-items: center;
+
+  /* space between logo and avatar */
+  justify-content: space-around;
+
+  padding: 18px 32px;
+  background-color: #F2F2F2;
+}
+
+
+/* ===============================
+   LOGO SECTION
+   =============================== */
+.header__logo-group {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* spacing between logo and text */
+}
+
+/* Logo image */
+.header__logo-img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain; /* keeps image ratio */
+}
+
+/* Brand name text */
+.header__brand {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1a1a2e;
+  letter-spacing: -0.2px;
+}
+
+
+/* ===============================
+   USER AVATAR
+   =============================== */
+.header__avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%; /* circular avatar */
+
+  background-color: #ffffff;
+  border: 1.5px solid #e0e0e0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* subtle shadow */
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* Avatar initials/text */
+.header__avatar-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a2e;
+  letter-spacing: 0.3px;
+}
+
+
+/* ===============================
+   RESPONSIVE (MOBILE)
+   =============================== */
+@media (max-width: 600px) {
+
+  .header {
+    padding: 14px 18px; /* reduced spacing */
+  }
+
+  .header__brand {
+    font-size: 16px;
+  }
+
+  .header__avatar {
+    width: 38px;
+    height: 38px;
+  }
+}

@@ -1,0 +1,399 @@
+
+/* ---- Base ---- */
+body.dark-mode {
+  background-color: #0f1117 !important;
+  color: #e5e7eb;
+}
+
+body.light-mode {
+  background-color: #e8eaed;
+  color: #111827;
+}
+
+
+/* ---- Login page ---- */
+body.dark-mode .page-wrapper {
+  background-color: #0f1117;
+}
+
+body.dark-mode .login-card {
+  background: #1a1d27;
+  box-shadow: 0 4px 32px rgba(0, 0, 0, 0.4), 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+body.dark-mode .card-title {
+  color: #f3f4f6;
+}
+
+body.dark-mode .input-field {
+  background: #252836;
+  border-color: #374151;
+  color: #f3f4f6;
+}
+
+body.dark-mode .input-field::placeholder {
+  color: #6b7280;
+}
+
+body.dark-mode .input-field:focus {
+  border-color: #34d399;
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.12);
+}
+
+body.dark-mode .continue-btn {
+  background: #065f46;
+}
+
+body.dark-mode .continue-btn:hover {
+  background: #047857;
+  box-shadow: 0 4px 16px rgba(52, 211, 153, 0.2);
+}
+
+body.dark-mode .continue-btn:active {
+  background: #064e3b;
+}
+
+body.dark-mode .icon-btn {
+  background: #1a1d27;
+  border-color: #374151;
+  color: #d1d5db;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .icon-btn:hover {
+  background: #252836;
+}
+
+body.dark-mode .footer-text {
+  color: #9ca3af;
+}
+
+body.dark-mode .footer-link {
+  color: #60a5fa;
+}
+
+/* ---- Mobile login overrides ---- */
+@media (max-width: 480px) {
+  body.dark-mode .page-wrapper {
+    background-color: #0f1117;
+  }
+
+  body.dark-mode .input-field {
+    background: #1e2130;
+    border-color: #374151;
+  }
+
+  body.dark-mode .input-field:focus {
+    background: #1e2130;
+  }
+}
+
+
+
+
+
+/* ---- Institute Selection page ---- */
+body.dark-mode .institute-selection-page {
+  background-color: #0f1117 !important;
+}
+
+
+/* ---- Header ---- */
+body.dark-mode .header {
+  background-color: #0f1117;
+}
+
+body.dark-mode .header__brand {
+  color: #f3f4f6;
+}
+
+body.dark-mode .header__avatar {
+  background-color: #1a1d27;
+  border-color: #374151;
+}
+
+body.dark-mode .header__avatar-text {
+  color: #e5e7eb;
+}
+
+
+
+
+/* ---- InstituteCard ---- */
+body.dark-mode .institute-card {
+  background-color: #181818;
+  border-color: #2D2D2D;
+}
+
+body.dark-mode .institute-card--hovered {
+  border-color: #4b6fa5;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .institute-card__logo-wrap {
+  border-color: #2d3141;
+}
+
+body.dark-mode .institute-card__name {
+  color: #f3f4f6;
+}
+
+body.dark-mode .institute-card__location {
+  color: #9ca3af;
+}
+
+body.dark-mode .institute-card__type {
+  color: #9ca3af;
+}
+
+body.dark-mode .institute-card__arrow-btn {
+  background-color: #252836;
+  border-color: #374151;
+}
+
+body.dark-mode .institute-card__arrow-btn--hovered {
+  background-color: #1e3558;
+  border-color: #4b6fa5;
+}
+
+/* ---- Footer ---- */
+body.dark-mode .footer,
+body.dark-mode .footerRole {
+  color: #9ca3af;
+}
+
+body.dark-mode .footer__text,
+body.dark-mode .footerRole__text {
+  color: #6b7280;
+}
+
+body.dark-mode .footer__link,
+body.dark-mode .footerRole__link {
+  color: #60a5fa;
+}
+
+/* ---- Empty state ---- */
+body.dark-mode .institute-list__empty {
+  color: #6b7280;
+}
+
+/* ================================================
+   Dashboard
+   ================================================ */
+
+body.dark-mode .dashboard-page {
+  background-color: #0f1117;
+}
+
+/* Dashboard sticky header */
+body.dark-mode .dashboard-header {
+  background-color: #141720;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .header-logo__text {
+  color: #e5e7eb;
+}
+
+body.dark-mode .header-menu-btn span {
+  background-color: #9ca3af;
+}
+
+body.dark-mode .header-menu-btn:hover span {
+  background-color: #e5e7eb;
+}
+
+/* Logout bar */
+body.dark-mode .logout-bar__btn {
+  background-color: #1a1d27;
+  border-color: #374151;
+  color: #d1d5db;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .logout-bar__btn:hover {
+  background-color: #2a1a10;
+  border-color: #e07b39;
+  color: #f59e5a;
+  box-shadow: 0 3px 10px rgba(224, 123, 57, 0.2);
+}
+
+/* Dashboard main content */
+body.dark-mode .dashboard-main__title {
+  color: #bfdbfe;
+}
+
+/* Stat cards — override colored backgrounds for dark readability */
+body.dark-mode .stat-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .card--blue {
+  background-color: #1a2540;
+}
+
+body.dark-mode .card--blue .stat-card__count {
+  color: #60a5fa;
+}
+
+body.dark-mode .card--green {
+  background-color: #132413;
+}
+
+body.dark-mode .card--green .stat-card__count {
+  color: #4ade80;
+}
+
+body.dark-mode .card--orange {
+  background-color: #271a0e;
+}
+
+body.dark-mode .card--orange .stat-card__count {
+  color: #fb923c;
+}
+
+body.dark-mode .card--purple {
+  background-color: #1e1535;
+}
+
+body.dark-mode .card--purple .stat-card__count {
+  color: #a78bfa;
+}
+
+body.dark-mode .stat-card__label {
+  color: #e5e7eb;
+}
+
+body.dark-mode .stat-card__description {
+  color: #9ca3af;
+}
+
+body.dark-mode .stat-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+/* ================================================
+   Role Selection page
+   ================================================ */
+
+body.dark-mode .role-page {
+  background-color: #0f1117;
+}
+
+/* Change institute button */
+body.dark-mode .role-page__change-btn {
+  background: #1a1d27;
+  color: #d1d5db;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .role-page__change-btn:hover {
+  background: #252836;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .role-page__change-btn svg {
+  stroke: #9ca3af;
+}
+
+/* Institute card (highlighted card at top of role page) */
+body.dark-mode .role-page__institute-card {
+  background: #162035;
+  border-color: #2a3a52;
+}
+
+body.dark-mode .role-page__institute-name {
+  color: #e5e7eb;
+}
+
+body.dark-mode .role-page__institute-location {
+  color: #7a8a9a;
+}
+
+body.dark-mode .role-page__institute-logo {
+  border-color: #2a3a52;
+}
+
+/* Title block */
+body.dark-mode .role-page__title {
+  color: #e5e7eb;
+}
+
+body.dark-mode .role-page__subtitle {
+  color: #9ca3af;
+}
+
+/* Role cards */
+body.dark-mode .role-card {
+  background: #1a1d27;
+  border-color: #2d3141;
+}
+
+body.dark-mode .role-card:hover {
+  border-color: #4b6fa5;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+}
+
+body.dark-mode .role-card__label {
+  color: #e5e7eb;
+}
+
+body.dark-mode .role-card__desc {
+  color: #6b7280;
+}
+
+/* Role icon backgrounds */
+body.dark-mode .role-card__icon--admin {
+  background-color: #0e2418;
+}
+
+body.dark-mode .role-card__icon--principal {
+  background-color: #1a1030;
+}
+
+body.dark-mode .role-card__icon--teacher {
+  background-color: #0d1e2e;
+}
+
+body.dark-mode .role-card__icon--parent {
+  background-color: #271a0e;
+}
+
+/* Arrow button on role cards */
+body.dark-mode .role-card__arrow {
+  background: #252836;
+  border-color: #374151;
+}
+
+body.dark-mode .role-card:hover .role-card__arrow {
+  background: #1e3558;
+}
+
+body.dark-mode .role-card__arrow svg {
+  stroke: #9ca3af;
+}
+
+/* Footer hint */
+body.dark-mode .role-page__footer-hint {
+  color: #6b7280;
+}
+
+body.dark-mode .role-page__footer-hint a {
+  color: #60a5fa;
+}
+
+/* ================================================
+   WelcomeSearch Component
+   ================================================ */
+
+body.dark-mode .welcome-container {
+  background-color: transparent; /* inherits dark page background */
+}
+
+body.dark-mode .welcome-title {
+  color: #FFFFFF;
+}
+
+body.dark-mode .welcome-subtitle {
+  color: #9ca3af;
+}

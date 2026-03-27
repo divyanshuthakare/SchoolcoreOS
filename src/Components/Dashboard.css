@@ -1,0 +1,356 @@
+/* ===============================
+   DASHBOARD PAGE CONTAINER
+   =============================== */
+.dashboard-page {
+  min-height: 100vh; /* full screen height */
+  background-color: #F2F2F2; /* light background */
+  display: flex;
+  flex-direction: column; /* header + main vertical */
+}
+
+
+/* ===============================
+   HEADER SECTION
+   =============================== */
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* left + right spacing */
+  background-color: #ffffff;
+  padding: 0 24px;
+  height: 60px;
+
+  /* subtle shadow for elevation */
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+
+  /* sticky header */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Left section (menu + logo) */
+.dashboard-header__left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Right section (avatar + logout) */
+.dashboard-header__right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+
+/* ===============================
+   PROFILE GROUP (avatar + logout)
+   =============================== */
+.header-profile-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+
+/* ===============================
+   HAMBURGER MENU BUTTON
+   =============================== */
+.header-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  padding: 4px;
+  width: 32px;
+  height: 32px;
+}
+
+/* Hamburger lines */
+.header-menu-btn span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background-color: #374151;
+  border-radius: 2px;
+
+  /* smooth color transition */
+  transition: background-color 0.2s;
+}
+
+/* Hover effect */
+.header-menu-btn:hover span {
+  background-color: #1e3a5f;
+}
+
+
+/* ===============================
+   LOGO SECTION
+   =============================== */
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+/* Logo icon wrapper */
+.header-logo__icon {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SVG inside logo */
+.header-logo__icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Logo text */
+.header-logo__text {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e3a5f;
+  letter-spacing: -0.01em;
+}
+
+
+/* ===============================
+   USER AVATAR
+   =============================== */
+.header-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%; /* circle */
+
+  background-color: #e07b39;
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: default;
+  user-select: none;
+  letter-spacing: 0.02em;
+}
+
+
+/* ===============================
+   LOGOUT BUTTON
+   =============================== */
+.header-logout-btn {
+  font-size: 11px;
+  font-weight: 500;
+
+  color: #374151;
+  background: none;
+
+  border: 1.5px solid #d1d5db;
+  border-radius: 5px;
+
+  padding: 3px 10px;
+  cursor: pointer;
+
+  /* smooth hover transition */
+  transition: background-color 0.18s, border-color 0.18s, color 0.18s;
+
+  white-space: nowrap;
+  line-height: 1.4;
+}
+
+/* Hover state */
+.header-logout-btn:hover {
+  background-color: #f9fafb;
+  border-color: #9ca3af;
+  color: #111827;
+}
+
+
+/* ===============================
+   MAIN DASHBOARD CONTENT
+   =============================== */
+.dashboard-main {
+  flex: 1; /* fill remaining space */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 60px 24px 80px;
+}
+
+/* Title */
+.dashboard-main__title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e3a5f;
+
+  text-align: center;
+  line-height: 1.4;
+
+  margin-bottom: 48px;
+  letter-spacing: -0.01em;
+}
+
+
+/* ===============================
+   STATS GRID
+   =============================== */
+.stats-grid {
+  display: grid;
+
+  /* 2 column layout */
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 20px;
+  width: 100%;
+  max-width: 680px;
+}
+
+
+/* ===============================
+   STAT CARD
+   =============================== */
+.stat-card {
+  border-radius: 14px;
+  padding: 24px 22px;
+
+  /* soft shadow */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+
+  /* hover animation */
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+/* Hover effect */
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.11);
+}
+
+/* Count (big number) */
+.stat-card__count {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  letter-spacing: -0.02em;
+}
+
+/* Label */
+.stat-card__label {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+/* Description */
+.stat-card__description {
+  font-size: 12.5px;
+  color: #4b5563;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+/* ===============================
+   CARD COLOR VARIANTS
+   =============================== */
+
+/* Blue card */
+.card--blue {
+  background-color: #dbeafe;
+}
+.card--blue .stat-card__count {
+  color: #2563eb;
+}
+
+/* Green card */
+.card--green {
+  background-color: #dcfce7;
+}
+.card--green .stat-card__count {
+  color: #16a34a;
+}
+
+/* Orange card */
+.card--orange {
+  background-color: #ffedd5;
+}
+.card--orange .stat-card__count {
+  color: #ea580c;
+}
+
+/* Purple card */
+.card--purple {
+  background-color: #ede9fe;
+}
+.card--purple .stat-card__count {
+  color: #7c3aed;
+}
+
+
+/* ===============================
+   RESPONSIVE DESIGN
+   =============================== */
+
+/* Tablet view */
+@media (max-width: 768px) {
+  .dashboard-main__title {
+    font-size: 22px;
+  }
+
+  .stats-grid {
+    max-width: 100%;
+    gap: 16px;
+  }
+}
+
+/* Mobile view */
+@media (max-width: 500px) {
+
+  /* Single column layout */
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-main {
+    padding: 40px 16px 60px;
+  }
+
+  .dashboard-main__title {
+    font-size: 20px;
+    margin-bottom: 32px;
+  }
+
+  /* Header adjustments */
+  .dashboard-header {
+    padding: 0 16px;
+    height: auto;
+    min-height: 60px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .header-profile-group {
+    gap: 3px;
+  }
+
+  .header-logout-btn {
+    font-size: 10px;
+    padding: 2px 8px;
+  }
+}

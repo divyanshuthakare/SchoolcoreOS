@@ -1,0 +1,76 @@
+/* ===============================
+   SEARCH BAR WRAPPER
+   =============================== */
+.searchbar__wrapper {
+  width: 100%;
+  max-width: 560px; /* limit width for better layout */
+
+  margin: 0 auto 28px auto; /* center + bottom spacing */
+}
+
+
+/* ===============================
+   SEARCH BAR CONTAINER
+   =============================== */
+.searchbar__container {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between icon and input */
+
+  background-color: #ffffff;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 10px;
+
+  padding: 11px 16px;
+}
+
+
+/* ===============================
+   SEARCH ICON
+   =============================== */
+.searchbar__icon {
+  width: 18px;
+  height: 18px;
+
+  flex-shrink: 0; /* prevents shrinking */
+  opacity: 0.55; /* subtle look */
+}
+
+
+/* ===============================
+   INPUT FIELD
+   =============================== */
+.searchbar__input {
+  border: none;
+  outline: none; /* remove default focus outline */
+
+  font-size: 15px;
+  color: #444;
+
+  background: transparent;
+  width: 100%;
+
+  font-family: inherit; /* inherit parent font */
+}
+
+/* Placeholder styling */
+.searchbar__input::placeholder {
+  color: #b0b0b0;
+  font-size: 15px;
+}
+
+
+/* ===============================
+   RESPONSIVE (MOBILE)
+   =============================== */
+@media (max-width: 600px) {
+
+  .searchbar__wrapper {
+    max-width: 100%; /* full width on mobile */
+    margin-bottom: 20px;
+  }
+
+  .searchbar__container {
+    padding: 12px 14px;
+  }
+}

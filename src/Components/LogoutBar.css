@@ -1,0 +1,110 @@
+/* ============================================================
+   LOGOUT BAR
+   Positioned below the sticky header and aligned to the right
+   ============================================================ */
+.logout-bar {
+  width: 100%;
+
+  display: flex;
+  justify-content: flex-end; /* align button to right */
+  align-items: center;
+
+  padding: 10px 24px 0;
+
+  /* ensures padding doesn't affect layout width */
+  box-sizing: border-box;
+}
+
+
+/* ===============================
+   LOGOUT BUTTON
+   =============================== */
+.logout-bar__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px; /* space between icon and text */
+
+  font-size: 13px;
+  font-weight: 600;
+
+  color: #374151;
+  background-color: #ffffff;
+
+  border: 1.5px solid #d1d5db;
+  border-radius: 8px;
+
+  padding: 7px 16px;
+  cursor: pointer;
+
+  letter-spacing: 0.01em;
+
+  /* subtle shadow */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+
+  /* smooth interaction transitions */
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.15s ease;
+
+  white-space: nowrap;
+}
+
+
+/* Hover state */
+.logout-bar__btn:hover {
+  background-color: #fff4ee;
+  border-color: #e07b39;
+  color: #c2611f;
+
+  box-shadow: 0 3px 10px rgba(224, 123, 57, 0.18);
+
+  transform: translateY(-1px); /* slight lift effect */
+}
+
+
+/* Active (click) state */
+.logout-bar__btn:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ===============================
+   ICON INSIDE BUTTON
+   =============================== */
+.logout-bar__icon {
+  width: 15px;
+  height: 15px;
+
+  flex-shrink: 0; /* prevents shrinking */
+  color: inherit; /* inherits button text color */
+}
+
+
+/* ===============================
+   RESPONSIVE (TABLET)
+   =============================== */
+@media (max-width: 768px) {
+  .logout-bar {
+    padding: 8px 20px 0;
+  }
+}
+
+
+/* ===============================
+   RESPONSIVE (MOBILE)
+   =============================== */
+@media (max-width: 500px) {
+
+  .logout-bar {
+    padding: 8px 16px 0;
+  }
+
+  .logout-bar__btn {
+    font-size: 12px;
+    padding: 6px 13px;
+  }
+}

@@ -1,0 +1,89 @@
+/* ===============================
+   FOOTER (DEFAULT)
+   =============================== */
+.footer {
+  padding: 32px 24px 28px; /* top, horizontal, bottom spacing */
+  text-align: center;
+  margin-top: 50px; /* space from content above */
+}
+
+/* Footer text */
+.footer__text {
+  font-size: 13.5px;
+  color: #888; /* muted text */
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Footer link */
+.footer__link {
+  color: #2563a8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Hover effect */
+.footer__link:hover {
+  text-decoration: underline;
+}
+
+
+/* ===============================
+   FOOTER RESPONSIVE (MOBILE)
+   =============================== */
+@media (max-width: 600px) {
+  .footer {
+    padding: 28px 18px 24px;
+  }
+
+  .footer__text {
+    font-size: 13px;
+  }
+}
+
+
+
+/* ===============================
+   FOOTER ROLE (DUPLICATE STRUCTURE)
+   =============================== */
+
+
+.footerRole {
+  padding: 32px 24px 28px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* FooterRole text */
+.footerRole__text {
+  font-size: 13.5px;
+  color: #888;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* FooterRole link */
+.footerRole__link {
+  color: #2563a8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Hover */
+.footerRole__link:hover {
+  text-decoration: underline;
+}
+
+
+/* ===============================
+   FOOTER ROLE RESPONSIVE
+   =============================== */
+@media (max-width: 600px) {
+  .footerRole {
+    padding: 28px 18px 24px;
+  }
+
+  .footerRole__text {
+    font-size: 13px;
+  }
+}
